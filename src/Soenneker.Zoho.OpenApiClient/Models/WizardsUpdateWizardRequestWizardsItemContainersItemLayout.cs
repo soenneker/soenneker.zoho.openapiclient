@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Layout from which wizard fields are sourced.
+    /// Specify the layout from which the wizard fields are sourced.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemLayout : IAdditionalDataHolder, IParsable
@@ -31,7 +31,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         /// <summary>Specify `true` to remove this layout binding from the container.</summary>
         public bool? Delete { get => _explicitNullValueDelete; set { _explicitNullValueDelete = value; AdditionalData?.Remove("_delete"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("_delete"); else _explicitNullProperties?.Remove("_delete"); } }
         private bool? _explicitNullValueDelete = default!;
-        /// <summary>Numeric unique identifier of the layout.</summary>
+        /// <summary>Specify the unique numeric identifier of the layout. Refer to the [Get layouts metadata](layouts.yaml#$.paths./settings/layouts.get) resource for valid values.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
@@ -41,7 +41,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>Name of the layout. Ignored for resolution, used only for readability.</summary>
+        /// <summary>Specify the name of the layout. This value is used for readability only and is not used for layout resolution.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }

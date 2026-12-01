@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Element inside a segment, typically a field.
+    /// Specify an element within the segment, such as a field or query component. Each element includes a type, sequence number, and a resource reference.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItem : IAdditionalDataHolder, IParsable
@@ -28,7 +28,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Resource referenced by this element.</summary>
+        /// <summary>Specify the resource referenced by this element, identified by its name and unique ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemResource? Resource { get => _explicitNullValueResource; set { _explicitNullValueResource = value; AdditionalData?.Remove("resource"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("resource"); else _explicitNullProperties?.Remove("resource"); } }
@@ -38,10 +38,10 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemResource Resource { get => _explicitNullValueResource; set { _explicitNullValueResource = value; AdditionalData?.Remove("resource"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("resource"); else _explicitNullProperties?.Remove("resource"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemResource _explicitNullValueResource = default!;
 #endif
-        /// <summary>Sequence in which the element appears within the segment.</summary>
+        /// <summary>Specify the position of this element within the segment.</summary>
         public int? SequenceNumber { get => _explicitNullValueSequenceNumber; set { _explicitNullValueSequenceNumber = value; AdditionalData?.Remove("sequence_number"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sequence_number"); else _explicitNullProperties?.Remove("sequence_number"); } }
         private int? _explicitNullValueSequenceNumber = default!;
-        /// <summary>Type of the element, for example &apos;field&apos;.</summary>
+        /// <summary>Specify the type of the element.Possible values:field - The element references a CRM field.query_component - The element references a query component.segment - The element references another segment.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemType? _explicitNullValueType = default!;
         /// <summary>

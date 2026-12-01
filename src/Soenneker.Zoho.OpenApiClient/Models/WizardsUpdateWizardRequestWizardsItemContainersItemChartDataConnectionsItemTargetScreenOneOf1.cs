@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Use this when the connection points to an existing persisted screen.
+    /// Specify the target screen using its persistent numeric ID when referencing an already-saved screen.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemTargetScreenOneOf1 : IAdditionalDataHolder, IParsable

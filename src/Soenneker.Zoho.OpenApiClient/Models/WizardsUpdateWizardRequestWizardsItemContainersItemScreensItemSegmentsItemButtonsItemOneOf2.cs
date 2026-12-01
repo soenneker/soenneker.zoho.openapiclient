@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Use this when referencing a button using a temporary reference_id in the same request.
+    /// Represents a button reference that identifies a button within the same request using a temporary reference_id.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemButtonsItemOneOf2 : IAdditionalDataHolder, IParsable

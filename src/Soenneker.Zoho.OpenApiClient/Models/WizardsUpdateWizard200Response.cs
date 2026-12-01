@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Response body returned after updating a wizard.
+    /// Represents the response body returned after a successful wizard update operation, containing the status, code, message, and identifier of the updated wizard.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizard200Response : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>List of update results for each wizard.</summary>
+        /// <summary>Represents the list of update results for the wizard.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard200ResponseWizardsItem>? Wizards { get => _explicitNullValueWizards; set { _explicitNullValueWizards = value; AdditionalData?.Remove("wizards"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wizards"); else _explicitNullProperties?.Remove("wizards"); } }

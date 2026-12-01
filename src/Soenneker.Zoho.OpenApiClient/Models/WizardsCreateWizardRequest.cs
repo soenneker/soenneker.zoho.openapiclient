@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// The request body to create a wizard.
+    /// The request body must contain a wizards array with one object. The object defines the wizard configuration, including the module, name, active status, profiles or portal user types, and containers.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsCreateWizardRequest : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The definition of the wizard structure.</summary>
+        /// <summary>Specify the wizard configuration to create. The array must contain one wizard object with the module, name, active status, and containers.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsCreateWizardRequestWizardsItem>? Wizards { get => _explicitNullValueWizards; set { _explicitNullValueWizards = value; AdditionalData?.Remove("wizards"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wizards"); else _explicitNullProperties?.Remove("wizards"); } }

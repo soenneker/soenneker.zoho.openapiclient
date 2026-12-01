@@ -34,7 +34,7 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards.Item
         {
         }
         /// <summary>
-        /// Deletes the specified wizard configuration.
+        /// To delete a specific wizard configuration from your Zoho CRM organization.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200Response"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -96,10 +96,10 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Zoho.OpenApiClient.Models.WizardsGetWizardDetails200Response>(requestInfo, global::Soenneker.Zoho.OpenApiClient.Models.WizardsGetWizardDetails200Response.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the specified wizard including screens, containers, field configurations, and rules - based on the data provided in the request.
+        /// To update the configuration of a specified wizard in your Zoho CRM organization, including its screens, containers, field configurations, and conditional rules.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard200Response"/></returns>
-        /// <param name="body">Request body to update an existing wizard configuration.</param>
+        /// <param name="body">Specify the wizard configuration to update, including its module, name, active status, profiles, portal user types, and containers.</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400Response">When receiving a 400 status code</exception>
@@ -129,7 +129,7 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard200Response>(requestInfo, global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard200Response.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Deletes the specified wizard configuration.
+        /// To delete a specific wizard configuration from your Zoho CRM organization.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -167,10 +167,10 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the specified wizard including screens, containers, field configurations, and rules - based on the data provided in the request.
+        /// To update the configuration of a specified wizard in your Zoho CRM organization, including its screens, containers, field configurations, and conditional rules.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
-        /// <param name="body">Request body to update an existing wizard configuration.</param>
+        /// <param name="body">Specify the wizard configuration to update, including its module, name, active status, profiles, portal user types, and containers.</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

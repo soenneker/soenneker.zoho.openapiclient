@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Connection from a source button to a target screen.
+    /// Specify the connection from a source button to a target screen in the wizard flow.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItem : IAdditionalDataHolder, IParsable
@@ -26,7 +26,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Button from which the connection originates.</summary>
+        /// <summary>Specify the button from which the connection originates.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemSourceButton? SourceButton { get => _explicitNullValueSourceButton; set { _explicitNullValueSourceButton = value; AdditionalData?.Remove("source_button"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source_button"); else _explicitNullProperties?.Remove("source_button"); } }
@@ -36,7 +36,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemSourceButton SourceButton { get => _explicitNullValueSourceButton; set { _explicitNullValueSourceButton = value; AdditionalData?.Remove("source_button"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("source_button"); else _explicitNullProperties?.Remove("source_button"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemSourceButton _explicitNullValueSourceButton = default!;
 #endif
-        /// <summary>Target screen node in the wizard flow that this connection points to. Either an existing screen (`id`) or a temporary screen (`reference_id`) must be provided.</summary>
+        /// <summary>Specify the target screen node in the wizard flow that this connection points to. Either an existing screen (`id`) or a temporary screen (`reference_id`) must be provided.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemTargetScreen? TargetScreen { get => _explicitNullValueTargetScreen; set { _explicitNullValueTargetScreen = value; AdditionalData?.Remove("target_screen"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("target_screen"); else _explicitNullProperties?.Remove("target_screen"); } }

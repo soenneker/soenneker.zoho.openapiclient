@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Use this when referencing by id.
+    /// Specify the source button using its persistent numeric ID.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemSourceButtonOneOf1 : IAdditionalDataHolder, IParsable

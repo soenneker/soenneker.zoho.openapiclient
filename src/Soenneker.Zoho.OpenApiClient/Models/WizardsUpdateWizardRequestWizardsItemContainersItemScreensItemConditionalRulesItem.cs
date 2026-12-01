@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Conditional rule configuration for the screen.
+    /// Specify a conditional rule configuration, including its criteria, the event on which it executes, and the action to take when the condition is met.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItem : IAdditionalDataHolder, IParsable
@@ -30,7 +30,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
             else if (parseNode.GetChildNode("query_id") is { } nullNodeQueryId && nullNodeQueryId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) QueryId = null;
         }
 
-        /// <summary>List of actions executed when the criteria is satisfied.</summary>
+        /// <summary>Specify the list of actions to execute when the conditional rule criteria is satisfied.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItemActionsItem>? Actions { get => _explicitNullValueActions; set { _explicitNullValueActions = value; AdditionalData?.Remove("actions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("actions"); else _explicitNullProperties?.Remove("actions"); } }
@@ -42,7 +42,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 #endif
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Criteria expression evaluated for this rule.</summary>
+        /// <summary>Specify the criteria expression to be evaluated for this conditional rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItemCriteria? Criteria { get => _explicitNullValueCriteria; set { _explicitNullValueCriteria = value; AdditionalData?.Remove("criteria"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("criteria"); else _explicitNullProperties?.Remove("criteria"); } }
@@ -55,7 +55,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         /// <summary>Specify `true` to delete this existing conditional rule. Applicable only when `query_id` is provided.</summary>
         public bool? Delete { get => _explicitNullValueDelete; set { _explicitNullValueDelete = value; AdditionalData?.Remove("_delete"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("_delete"); else _explicitNullProperties?.Remove("_delete"); } }
         private bool? _explicitNullValueDelete = default!;
-        /// <summary>Event on which the rule executes, for example &apos;create_edit&apos;.</summary>
+        /// <summary>Specify the event on which the conditional rule executes.Possible values:create - Execute the rule when a record is created.edit - Execute the rule when a record is edited.create_edit - Execute the rule on both record creation and editing.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ExecuteOn { get => _explicitNullValueExecuteOn; set { _explicitNullValueExecuteOn = value; AdditionalData?.Remove("execute_on"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("execute_on"); else _explicitNullProperties?.Remove("execute_on"); } }
@@ -65,7 +65,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string ExecuteOn { get => _explicitNullValueExecuteOn; set { _explicitNullValueExecuteOn = value; AdditionalData?.Remove("execute_on"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("execute_on"); else _explicitNullProperties?.Remove("execute_on"); } }
         private string _explicitNullValueExecuteOn = default!;
 #endif
-        /// <summary>Specify the unique numeric identifier of an existing conditional rule to update in place. Omit this to add a new conditional rule.</summary>
+        /// <summary>Specify the unique identifier of an existing conditional rule to update in place. Omit this to add a new conditional rule.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? QueryId { get => _explicitNullValueQueryId; set { _explicitNullValueQueryId = value; AdditionalData?.Remove("query_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("query_id"); else _explicitNullProperties?.Remove("query_id"); } }

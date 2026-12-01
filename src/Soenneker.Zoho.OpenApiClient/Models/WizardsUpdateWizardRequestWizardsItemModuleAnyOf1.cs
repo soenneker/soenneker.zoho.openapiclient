@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Module is specified using its API name.
+    /// Represents a module reference specified using the module&apos;s API name.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemModuleAnyOf1 : IAdditionalDataHolder, IParsable

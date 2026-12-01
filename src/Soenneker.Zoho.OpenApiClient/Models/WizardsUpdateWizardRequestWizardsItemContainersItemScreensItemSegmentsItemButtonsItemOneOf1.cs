@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Use this when referencing an existing button using its unique ID.
+    /// Represents a button reference that identifies an existing button by its unique identifier.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemButtonsItemOneOf1 : IAdditionalDataHolder, IParsable

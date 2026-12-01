@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Represents the variant where the wizard is made available via client portal user types.
+    /// Represents the wizard configuration variant in which access is granted to client portal user types. Use this variant when the wizard is to be made available to specific portal user types instead of CRM profiles.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsCreateWizardRequestWizardsItemAnyOf2 : IAdditionalDataHolder, IParsable

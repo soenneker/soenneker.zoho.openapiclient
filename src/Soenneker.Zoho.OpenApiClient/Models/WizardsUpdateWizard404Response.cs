@@ -9,7 +9,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Error response body returned when the requested wizard resource cannot be found due to an invalid URL pattern.
+    /// Represents the error response returned when the requested wizard resource cannot be found due to an invalid URL pattern.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizard404Response : ApiException, IAdditionalDataHolder, IParsable
@@ -34,7 +34,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         /// <summary>Represents the error code returned for the invalid URL pattern failure.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.InvalidUrlPatternCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.InvalidUrlPatternCode? _explicitNullValueCode = default!;
-        /// <summary>Additional information about the error, if available.</summary>
+        /// <summary>Represents the additional information about the error, if available.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard404ResponseOneOf1Details? Details { get => _explicitNullValueDetails; set { _explicitNullValueDetails = value; AdditionalData?.Remove("details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("details"); else _explicitNullProperties?.Remove("details"); } }
@@ -46,7 +46,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 #endif
         /// <summary>The primary error message.</summary>
         public override string Message { get => MessageEscaped ?? string.Empty; }
-        /// <summary>Human-readable error message describing the issue.</summary>
+        /// <summary>Represents the error message describing the issue with the request URL.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? MessageEscaped { get => _explicitNullValueMessageEscaped; set { _explicitNullValueMessageEscaped = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }

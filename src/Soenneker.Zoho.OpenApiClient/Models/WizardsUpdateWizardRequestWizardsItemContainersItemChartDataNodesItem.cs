@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Node representing a screen on the wizard canvas.
+    /// Specify the details of a node representing a screen on the wizard canvas, including its position, whether it is the starting node, and a reference to the screen it represents.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataNodesItem : IAdditionalDataHolder, IParsable
@@ -30,13 +30,13 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>X-coordinate (in pixels) of the node on the canvas.</summary>
+        /// <summary>Specify the X-coordinate, in pixels, of the node on the wizard canvas.</summary>
         public int? PosX { get => _explicitNullValuePosX; set { _explicitNullValuePosX = value; AdditionalData?.Remove("pos_x"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pos_x"); else _explicitNullProperties?.Remove("pos_x"); } }
         private int? _explicitNullValuePosX = default!;
-        /// <summary>Y-coordinate (in pixels) of the node on the canvas.</summary>
+        /// <summary>Specify the Y-coordinate, in pixels, of the node on the wizard canvas.</summary>
         public int? PosY { get => _explicitNullValuePosY; set { _explicitNullValuePosY = value; AdditionalData?.Remove("pos_y"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pos_y"); else _explicitNullProperties?.Remove("pos_y"); } }
         private int? _explicitNullValuePosY = default!;
-        /// <summary>Screen represented by this node. Must refer to an existing screen or a new one in the same payload.</summary>
+        /// <summary>Specify the screen represented by this node. Use either the ID of an existing screen or a temporary reference ID for a screen created in the same request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataNodesItemScreen? Screen { get => _explicitNullValueScreen; set { _explicitNullValueScreen = value; AdditionalData?.Remove("screen"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("screen"); else _explicitNullProperties?.Remove("screen"); } }
@@ -46,7 +46,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataNodesItemScreen Screen { get => _explicitNullValueScreen; set { _explicitNullValueScreen = value; AdditionalData?.Remove("screen"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("screen"); else _explicitNullProperties?.Remove("screen"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemChartDataNodesItemScreen _explicitNullValueScreen = default!;
 #endif
-        /// <summary>Indicates whether this node is the starting screen in the flow.</summary>
+        /// <summary>Specify whether this node is the starting screen in the wizard flow.Possible values:true - This node is the starting screen of the wizard flow.false - This node is not the starting screen of the wizard flow.</summary>
         public bool? StartNode { get => _explicitNullValueStartNode; set { _explicitNullValueStartNode = value; AdditionalData?.Remove("start_node"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("start_node"); else _explicitNullProperties?.Remove("start_node"); } }
         private bool? _explicitNullValueStartNode = default!;
         /// <summary>

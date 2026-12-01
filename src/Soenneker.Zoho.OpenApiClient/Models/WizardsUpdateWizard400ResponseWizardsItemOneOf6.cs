@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Validation error when data is invalid and only json_path is present in details, without api_name.
+    /// Represents a validation error response for a wizard payload where the data is invalid and the error details contain a JSON path expression but no API name for the affected field.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizard400ResponseWizardsItemOneOf6 : IAdditionalDataHolder, IParsable
@@ -33,7 +33,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         /// <summary>Represents the error code returned when the number of weeks specified exceeds the allowed maximum.Possible values:**INVALID_DATA** - The weeks value is greater than the allowed maximum of 12.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.InvalidDataCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.InvalidDataCode? _explicitNullValueCode = default!;
-        /// <summary>Additional error details; the exact fields vary depending on the error code. Used when api_name is absent from the error details.</summary>
+        /// <summary>Represents additional error details for the INVALID_DATA error variant in which the api_name field is absent. The exact fields present vary depending on the specific validation failure.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6Details? Details { get => _explicitNullValueDetails; set { _explicitNullValueDetails = value; AdditionalData?.Remove("details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("details"); else _explicitNullProperties?.Remove("details"); } }
@@ -43,7 +43,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6Details Details { get => _explicitNullValueDetails; set { _explicitNullValueDetails = value; AdditionalData?.Remove("details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("details"); else _explicitNullProperties?.Remove("details"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6Details _explicitNullValueDetails = default!;
 #endif
-        /// <summary>Human-readable description of the validation error.</summary>
+        /// <summary>Represents the error message describing the validation failure.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }

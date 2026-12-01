@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Indicates that the delete operation was successful.</summary>
+    /// <summary>Indicates the status of the delete operation.Possible values:success - The wizard was deleted successfully.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardsDeleteWizards200ResponseWizardsItemStatus
     {

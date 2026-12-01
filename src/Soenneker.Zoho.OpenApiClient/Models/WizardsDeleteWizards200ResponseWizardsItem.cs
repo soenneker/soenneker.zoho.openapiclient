@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Result of deleting a single wizard.
+    /// Represents the result of the delete operation for a single wizard.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsDeleteWizards200ResponseWizardsItem : IAdditionalDataHolder, IParsable
@@ -30,10 +30,10 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Operation result code.</summary>
+        /// <summary>Represents the result code for the delete operation.Possible values:SUCCESS - The wizard was deleted successfully.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemCode? _explicitNullValueCode = default!;
-        /// <summary>Additional information about the deleted wizard.</summary>
+        /// <summary>Represents additional information about the deleted wizard, including its unique ID.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemDetails? Details { get => _explicitNullValueDetails; set { _explicitNullValueDetails = value; AdditionalData?.Remove("details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("details"); else _explicitNullProperties?.Remove("details"); } }
@@ -43,7 +43,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemDetails Details { get => _explicitNullValueDetails; set { _explicitNullValueDetails = value; AdditionalData?.Remove("details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("details"); else _explicitNullProperties?.Remove("details"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemDetails _explicitNullValueDetails = default!;
 #endif
-        /// <summary>Human-readable message describing the result of the delete operation.</summary>
+        /// <summary>Represents the message describing the result of the delete operation.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
@@ -53,7 +53,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string Message { get => _explicitNullValueMessage; set { _explicitNullValueMessage = value; AdditionalData?.Remove("message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("message"); else _explicitNullProperties?.Remove("message"); } }
         private string _explicitNullValueMessage = default!;
 #endif
-        /// <summary>Indicates that the delete operation was successful.</summary>
+        /// <summary>Indicates the status of the delete operation.Possible values:success - The wizard was deleted successfully.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItemStatus? _explicitNullValueStatus = default!;
         /// <summary>

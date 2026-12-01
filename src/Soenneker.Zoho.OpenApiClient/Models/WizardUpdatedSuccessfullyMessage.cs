@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Message describing the update result.</summary>
+    /// <summary>Represents the message describing the result of the wizard update request.Possible values:wizard updated successfully - The wizard was updated without errors.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardUpdatedSuccessfullyMessage
     {

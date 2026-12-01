@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Specify the tab traversal direction for keyboard navigation within this segment (legacy layout only).Possible values:- `left_to_right` - Tab moves through elements from left to right.- `top_to_bottom` - Tab moves through elements from top to bottom.</summary>
+    /// <summary>Specify the tab traversal direction for keyboard navigation within this segment. Applicable to legacy layouts only.Possible values:left_to_right - Tab moves through elements from left to right.top_to_bottom - Tab moves through elements from top to bottom.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemTabTraversal
     {

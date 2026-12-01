@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Request body to update an existing wizard configuration.
+    /// Specify the wizard configuration to update, including its module, name, active status, profiles, portal user types, and containers.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequest : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>List of wizard definitions to be updated. Only one wizard can be updated per request.</summary>
+        /// <summary>Specify the list of wizard definitions to update. Only one wizard can be updated per request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItem>? Wizards { get => _explicitNullValueWizards; set { _explicitNullValueWizards = value; AdditionalData?.Remove("wizards"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wizards"); else _explicitNullProperties?.Remove("wizards"); } }

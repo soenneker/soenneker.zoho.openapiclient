@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Shape for lock-type actions that target a field with exemptions.
+    /// Specify a lock-type action that targets a field and includes exempted profiles or portal user types that are allowed to edit the field even after it is locked.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItemActionsItemOneOf3 : IAdditionalDataHolder, IParsable

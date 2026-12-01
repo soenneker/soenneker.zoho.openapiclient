@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Operation result code.</summary>
+    /// <summary>Represents the result code for the delete operation.Possible values:SUCCESS - The wizard was deleted successfully.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardsDeleteWizards200ResponseWizardsItemCode
     {

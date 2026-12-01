@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Segment inside a screen.
+    /// Specify a segment within the screen, grouping related fields, text, or buttons. Each segment has a type, sequence number, display label, and the content it contains.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItem : IAdditionalDataHolder, IParsable
@@ -46,7 +46,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Buttons displayed inside this segment. Present for buttons segments.</summary>
+        /// <summary>Specify the buttons to display inside this segment. Applicable only for segments of type `buttons`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemButtonsItem>? Buttons { get => _explicitNullValueButtons; set { _explicitNullValueButtons = value; AdditionalData?.Remove("buttons"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttons"); else _explicitNullProperties?.Remove("buttons"); } }
@@ -56,7 +56,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemButtonsItem> Buttons { get => _explicitNullValueButtons; set { _explicitNullValueButtons = value; AdditionalData?.Remove("buttons"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("buttons"); else _explicitNullProperties?.Remove("buttons"); } }
         private List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemButtonsItem> _explicitNullValueButtons = default!;
 #endif
-        /// <summary>Static content, used for text_label segments.</summary>
+        /// <summary>Specify the static text content to display in this segment. Applicable only for text_label segment types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Content { get => _explicitNullValueContent; set { _explicitNullValueContent = value; AdditionalData?.Remove("content"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("content"); else _explicitNullProperties?.Remove("content"); } }
@@ -69,7 +69,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         /// <summary>Specify `true` to delete this existing segment. Applicable only when referencing an existing segment via `reference_id`.</summary>
         public bool? Delete { get => _explicitNullValueDelete; set { _explicitNullValueDelete = value; AdditionalData?.Remove("_delete"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("_delete"); else _explicitNullProperties?.Remove("_delete"); } }
         private bool? _explicitNullValueDelete = default!;
-        /// <summary>Display label of the segment.</summary>
+        /// <summary>Specify the display label of the segment as shown in the UI.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? DisplayLabel { get => _explicitNullValueDisplayLabel; set { _explicitNullValueDisplayLabel = value; AdditionalData?.Remove("display_label"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("display_label"); else _explicitNullProperties?.Remove("display_label"); } }
@@ -79,7 +79,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string DisplayLabel { get => _explicitNullValueDisplayLabel; set { _explicitNullValueDisplayLabel = value; AdditionalData?.Remove("display_label"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("display_label"); else _explicitNullProperties?.Remove("display_label"); } }
         private string _explicitNullValueDisplayLabel = default!;
 #endif
-        /// <summary>Field elements inside this segment. Present for composite segments.</summary>
+        /// <summary>Specify the field elements to include in this segment. Applicable for composite-type segments.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItem>? Elements { get => _explicitNullValueElements; set { _explicitNullValueElements = value; AdditionalData?.Remove("elements"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("elements"); else _explicitNullProperties?.Remove("elements"); } }
@@ -99,7 +99,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemFieldsItem> Fields { get => _explicitNullValueFields; set { _explicitNullValueFields = value; AdditionalData?.Remove("fields"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fields"); else _explicitNullProperties?.Remove("fields"); } }
         private List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemFieldsItem> _explicitNullValueFields = default!;
 #endif
-        /// <summary>Name of the segment (used for text_label and buttons segments).</summary>
+        /// <summary>Specify the name of the segment. Applicable to text_label and buttons segment types.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
@@ -109,7 +109,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
         private string _explicitNullValueName = default!;
 #endif
-        /// <summary>Internal reference identifier used to map this segment within the same request.</summary>
+        /// <summary>Temporary identifier used to map this segment within the same request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ReferenceId { get => _explicitNullValueReferenceId; set { _explicitNullValueReferenceId = value; AdditionalData?.Remove("reference_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reference_id"); else _explicitNullProperties?.Remove("reference_id"); } }
@@ -119,16 +119,16 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string ReferenceId { get => _explicitNullValueReferenceId; set { _explicitNullValueReferenceId = value; AdditionalData?.Remove("reference_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reference_id"); else _explicitNullProperties?.Remove("reference_id"); } }
         private string _explicitNullValueReferenceId = default!;
 #endif
-        /// <summary>Sequence in which the segment appears within the screen.</summary>
+        /// <summary>Specify the sequence number that determines the order in which the segment appears within the screen.</summary>
         public int? SequenceNumber { get => _explicitNullValueSequenceNumber; set { _explicitNullValueSequenceNumber = value; AdditionalData?.Remove("sequence_number"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sequence_number"); else _explicitNullProperties?.Remove("sequence_number"); } }
         private int? _explicitNullValueSequenceNumber = default!;
-        /// <summary>Specify the tab traversal direction for keyboard navigation within this segment (legacy layout only).Possible values:- `left_to_right` - Tab moves through elements from left to right.- `top_to_bottom` - Tab moves through elements from top to bottom.</summary>
+        /// <summary>Specify the tab traversal direction for keyboard navigation within this segment. Applicable to legacy layouts only.Possible values:left_to_right - Tab moves through elements from left to right.top_to_bottom - Tab moves through elements from top to bottom.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemTabTraversal? TabTraversal { get => _explicitNullValueTabTraversal; set { _explicitNullValueTabTraversal = value; AdditionalData?.Remove("tab_traversal"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tab_traversal"); else _explicitNullProperties?.Remove("tab_traversal"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemTabTraversal? _explicitNullValueTabTraversal = default!;
-        /// <summary>Type of segment, for example &apos;composite&apos;, &apos;text_label&apos;, or &apos;buttons&apos;.</summary>
+        /// <summary>Specify the type of segment to include on the screen.Possible values:composite - A segment that contains a mix of field elements arranged in columns.fields - A segment that lists fields directly, referenced by field ID only.subforms - A segment that contains subform fields, referenced by field ID or API name.text_label - A segment that displays static text content.widget - A segment that embeds a widget component.buttons - A segment that contains navigation or action buttons.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemType? _explicitNullValueType = default!;
-        /// <summary>Widget resource linked to this segment. Required when type is &apos;widget&apos;.</summary>
+        /// <summary>Specify the widget resource linked to this segment. Required when the segment type is set to `widget`.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemWidget? Widget { get => _explicitNullValueWidget; set { _explicitNullValueWidget = value; AdditionalData?.Remove("widget"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("widget"); else _explicitNullProperties?.Remove("widget"); } }

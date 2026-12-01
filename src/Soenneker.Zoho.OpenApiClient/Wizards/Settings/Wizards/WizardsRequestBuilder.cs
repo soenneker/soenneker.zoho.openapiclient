@@ -78,10 +78,10 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards
             return await RequestAdapter.SendAsync<global::Soenneker.Zoho.OpenApiClient.Models.WizardsGetAllWizards200Response>(requestInfo, global::Soenneker.Zoho.OpenApiClient.Models.WizardsGetAllWizards200Response.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Creates a wizard configuration for a specified module.
+        /// To create a wizard configuration for a specified module in your Zoho CRM organization.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Zoho.OpenApiClient.Models.WizardsCreateWizard201Response"/></returns>
-        /// <param name="body">The request body to create a wizard.</param>
+        /// <param name="body">The request body must contain a wizards array with one object. The object defines the wizard configuration, including the module, name, active status, profiles or portal user types, and containers.</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
         /// <exception cref="global::Soenneker.Zoho.OpenApiClient.Models.WizardsCreateWizard400ResponseError">When receiving a 400 status code</exception>
@@ -130,10 +130,10 @@ namespace Soenneker.Zoho.OpenApiClient.Wizards.Settings.Wizards
             return requestInfo;
         }
         /// <summary>
-        /// Creates a wizard configuration for a specified module.
+        /// To create a wizard configuration for a specified module in your Zoho CRM organization.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
-        /// <param name="body">The request body to create a wizard.</param>
+        /// <param name="body">The request body must contain a wizards array with one object. The object defines the wizard configuration, including the module, name, active status, profiles or portal user types, and containers.</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

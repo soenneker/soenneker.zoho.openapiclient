@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Type of the element, for example &apos;field&apos;.</summary>
+    /// <summary>Specify the type of the element.Possible values:field - The element references a CRM field.query_component - The element references a query component.segment - The element references another segment.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemElementsItemType
     {

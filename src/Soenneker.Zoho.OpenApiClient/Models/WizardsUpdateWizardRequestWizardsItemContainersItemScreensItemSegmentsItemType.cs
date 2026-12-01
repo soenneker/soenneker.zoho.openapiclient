@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Type of segment, for example &apos;composite&apos;, &apos;text_label&apos;, or &apos;buttons&apos;.</summary>
+    /// <summary>Specify the type of segment to include on the screen.Possible values:composite - A segment that contains a mix of field elements arranged in columns.fields - A segment that lists fields directly, referenced by field ID only.subforms - A segment that contains subform fields, referenced by field ID or API name.text_label - A segment that displays static text content.widget - A segment that embeds a widget component.buttons - A segment that contains navigation or action buttons.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemSegmentsItemType
     {

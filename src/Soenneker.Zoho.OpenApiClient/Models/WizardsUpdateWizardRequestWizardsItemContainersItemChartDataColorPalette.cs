@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Color palette used in the wizard canvas.
+    /// Specify the color palette used for buttons and other visual elements on the wizard canvas.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataColorPalette : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>List of hex color values used for button backgrounds.</summary>
+        /// <summary>Specify the list of hex color values used for button backgrounds on the wizard canvas.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? ButtonBackground { get => _explicitNullValueButtonBackground; set { _explicitNullValueButtonBackground = value; AdditionalData?.Remove("button_background"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("button_background"); else _explicitNullProperties?.Remove("button_background"); } }

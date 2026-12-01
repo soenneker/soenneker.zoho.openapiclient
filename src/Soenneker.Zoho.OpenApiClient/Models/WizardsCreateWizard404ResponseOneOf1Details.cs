@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Additional contextual error information, if any.
+    /// Represents additional contextual information about the error, if any.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsCreateWizard404ResponseOneOf1Details : IAdditionalDataHolder, IParsable

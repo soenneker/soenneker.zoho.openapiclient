@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Shape for actions that target a segment.
+    /// Specify an action that targets a segment on the wizard screen, using the segment object to identify the target.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItemActionsItemOneOf2 : IAdditionalDataHolder, IParsable

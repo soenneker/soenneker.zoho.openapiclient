@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Additional error details; the exact fields vary depending on the error code. Used when api_name is absent from the error details.
+    /// Represents additional error details for the INVALID_DATA error variant in which the api_name field is absent. The exact fields present vary depending on the specific validation failure.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizard400ResponseWizardsItemOneOf6Details : IAdditionalDataHolder, IParsable
@@ -34,7 +34,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>API name of the field involved in the error. Not present in this error variant.</summary>
+        /// <summary>Represents the API name of the field involved in the error. This field is not present in this INVALID_DATA error variant.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ApiName { get => _explicitNullValueApiName; set { _explicitNullValueApiName = value; AdditionalData?.Remove("api_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("api_name"); else _explicitNullProperties?.Remove("api_name"); } }
@@ -44,7 +44,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string ApiName { get => _explicitNullValueApiName; set { _explicitNullValueApiName = value; AdditionalData?.Remove("api_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("api_name"); else _explicitNullProperties?.Remove("api_name"); } }
         private string _explicitNullValueApiName = default!;
 #endif
-        /// <summary>Field on which the current field depends in a dependency validation error.</summary>
+        /// <summary>Represents the field on which the current field depends, included when the error is caused by a dependency validation failure.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6DetailsDependee? Dependee { get => _explicitNullValueDependee; set { _explicitNullValueDependee = value; AdditionalData?.Remove("dependee"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dependee"); else _explicitNullProperties?.Remove("dependee"); } }
@@ -54,7 +54,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6DetailsDependee Dependee { get => _explicitNullValueDependee; set { _explicitNullValueDependee = value; AdditionalData?.Remove("dependee"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dependee"); else _explicitNullProperties?.Remove("dependee"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.WizardsUpdateWizard400ResponseWizardsItemOneOf6DetailsDependee _explicitNullValueDependee = default!;
 #endif
-        /// <summary>Expected data type for the offending value (for example &apos;boolean&apos;, &apos;bigint&apos;).</summary>
+        /// <summary>Represents the expected data type for the field value that caused the validation error, such as &apos;boolean&apos; or &apos;bigint&apos;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? ExpectedDataType { get => _explicitNullValueExpectedDataType; set { _explicitNullValueExpectedDataType = value; AdditionalData?.Remove("expected_data_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("expected_data_type"); else _explicitNullProperties?.Remove("expected_data_type"); } }
@@ -64,7 +64,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string ExpectedDataType { get => _explicitNullValueExpectedDataType; set { _explicitNullValueExpectedDataType = value; AdditionalData?.Remove("expected_data_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("expected_data_type"); else _explicitNullProperties?.Remove("expected_data_type"); } }
         private string _explicitNullValueExpectedDataType = default!;
 #endif
-        /// <summary>JSONPath expression pointing to the invalid or missing value in the request body.</summary>
+        /// <summary>Represents the JSON path expression pointing to the invalid or missing value in the request body.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? JsonPath { get => _explicitNullValueJsonPath; set { _explicitNullValueJsonPath = value; AdditionalData?.Remove("json_path"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("json_path"); else _explicitNullProperties?.Remove("json_path"); } }
@@ -74,7 +74,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string JsonPath { get => _explicitNullValueJsonPath; set { _explicitNullValueJsonPath = value; AdditionalData?.Remove("json_path"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("json_path"); else _explicitNullProperties?.Remove("json_path"); } }
         private string _explicitNullValueJsonPath = default!;
 #endif
-        /// <summary>Pattern that the value was expected to match, when applicable.</summary>
+        /// <summary>Represents the regular expression pattern that the value was expected to match, when applicable.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Regex { get => _explicitNullValueRegex; set { _explicitNullValueRegex = value; AdditionalData?.Remove("regex"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("regex"); else _explicitNullProperties?.Remove("regex"); } }
@@ -84,7 +84,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
         public string Regex { get => _explicitNullValueRegex; set { _explicitNullValueRegex = value; AdditionalData?.Remove("regex"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("regex"); else _explicitNullProperties?.Remove("regex"); } }
         private string _explicitNullValueRegex = default!;
 #endif
-        /// <summary>Index of the resource in the path, when the error refers to a specific resource path index.</summary>
+        /// <summary>Represents the zero-based index of the resource in the path when the error refers to a specific resource path element.</summary>
         public int? ResourcePathIndex { get => _explicitNullValueResourcePathIndex; set { _explicitNullValueResourcePathIndex = value; AdditionalData?.Remove("resource_path_index"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("resource_path_index"); else _explicitNullProperties?.Remove("resource_path_index"); } }
         private int? _explicitNullValueResourcePathIndex = default!;
         /// <summary>

@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Response returned when a wizard is deleted successfully.
+    /// Represents the response returned when a wizard is deleted successfully.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsDeleteWizards200Response : IAdditionalDataHolder, IParsable
@@ -24,7 +24,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>List of delete operation results, one entry per wizard in the request.</summary>
+        /// <summary>Represents the list of delete operation results, containing one entry for the deleted wizard.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Zoho.OpenApiClient.Models.WizardsDeleteWizards200ResponseWizardsItem>? Wizards { get => _explicitNullValueWizards; set { _explicitNullValueWizards = value; AdditionalData?.Remove("wizards"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wizards"); else _explicitNullProperties?.Remove("wizards"); } }

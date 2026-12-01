@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Shape for actions that target a field.
+    /// Specify an action that targets a field on the wizard screen, using the field object to identify the target.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemScreensItemConditionalRulesItemActionsItemOneOf1 : IAdditionalDataHolder, IParsable

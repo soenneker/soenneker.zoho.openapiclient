@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
     /// <summary>
-    /// Use this when the connection points to a screen addressed by reference within the same request.
+    /// Specify the target screen using a temporary reference_id that refers to a screen created or updated within the same request.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class WizardsUpdateWizardRequestWizardsItemContainersItemChartDataConnectionsItemTargetScreenOneOf2 : IAdditionalDataHolder, IParsable
