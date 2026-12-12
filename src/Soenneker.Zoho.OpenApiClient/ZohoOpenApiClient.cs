@@ -33,6 +33,7 @@ using Soenneker.Zoho.OpenApiClient.Cadences_execution;
 using Soenneker.Zoho.OpenApiClient.Call_preferences;
 using Soenneker.Zoho.OpenApiClient.Cancel_meetings;
 using Soenneker.Zoho.OpenApiClient.Change_owner;
+using Soenneker.Zoho.OpenApiClient.Client_script;
 using Soenneker.Zoho.OpenApiClient.Composite_requests;
 using Soenneker.Zoho.OpenApiClient.Contact_roles;
 using Soenneker.Zoho.OpenApiClient.Conversion_option;
@@ -274,6 +275,11 @@ namespace Soenneker.Zoho.OpenApiClient
         public global::Soenneker.Zoho.OpenApiClient.Change_owner.Change_ownerRequestBuilder Change_owner
         {
             get => new global::Soenneker.Zoho.OpenApiClient.Change_owner.Change_ownerRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The client_script property</summary>
+        public global::Soenneker.Zoho.OpenApiClient.Client_script.Client_scriptRequestBuilder Client_script
+        {
+            get => new global::Soenneker.Zoho.OpenApiClient.Client_script.Client_scriptRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The composite_requests property</summary>
         public global::Soenneker.Zoho.OpenApiClient.Composite_requests.Composite_requestsRequestBuilder Composite_requests

@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>The error code identifying the type of compilation failure. Possible values: **COMPILATION_ERROR** - Indicates that a compilation error was encountered during inline script validation.</summary>
+    /// <summary>Represents the error code indicating the type of failure that occurred.Possible values:COMPILATION_ERROR - The client script code contains compilation errors and could not be processed.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum CompilationErrorCode
     {

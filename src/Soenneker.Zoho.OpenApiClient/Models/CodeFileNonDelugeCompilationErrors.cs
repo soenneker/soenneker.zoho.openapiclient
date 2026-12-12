@@ -30,7 +30,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The error code identifying the type of compilation failure. Possible values: **COMPILATION_ERROR** - Indicates that a compilation error was encountered during inline script validation.</summary>
+        /// <summary>Represents the error code indicating the type of failure that occurred.Possible values:COMPILATION_ERROR - The client script code contains compilation errors and could not be processed.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.CompilationErrorCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.CompilationErrorCode? _explicitNullValueCode = default!;
         /// <summary>Represents the error details for the compilation failure, including the list of individual errors found in the code.</summary>
