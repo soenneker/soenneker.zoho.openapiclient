@@ -2,7 +2,7 @@
   "descriptionHash": "D17873289DA3C5FD2200C1C9495185A7AB038C6B2B777F075DE11B33A4521D93A7096CAFED5D2764EC23C11B0F5A1D131E2363279256ABBE247CF3E8B5FB448E",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "ZohoOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Zoho.OpenApiClient",
