@@ -117,7 +117,7 @@ namespace Soenneker.Zoho.OpenApiClient.Email_notifications.Settings.Automation.E
             public Date? To { get; set; }
             /// <summary>Specify the automation feature type to filter usage data. When omitted, returns usage across all supported feature types.Possible values:workflow_rules - Filters usage data for Workflow Rules.approval_process - Filters usage data for Approval Processes.blueprint - Filters usage data for Blueprint Processes.orchestrations - Filters usage data for Orchestrations.wizards - Filters usage data for Wizards.modules - Filters usage data for module-level limits.email_notifications - Filters usage data for email notification actions.email_templates - Filters usage data for Email Templates.kiosks - Filters usage data for Kiosks.cadences - Filters usage data for Cadences.connected_workflows - Filters usage data for connected workflows.</summary>
             [QueryParameter("type")]
-            public global::Soenneker.Zoho.OpenApiClient.Models.ParamQueryType? Type { get; set; }
+            public global::Soenneker.Zoho.OpenApiClient.Models.EmailNotificationsParamQueryType? Type { get; set; }
         }
     }
 }

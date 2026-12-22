@@ -39,6 +39,7 @@ using Soenneker.Zoho.OpenApiClient.Contact_roles;
 using Soenneker.Zoho.OpenApiClient.Conversion_option;
 using Soenneker.Zoho.OpenApiClient.ConvertNamespace;
 using Soenneker.Zoho.OpenApiClient.Coql;
+using Soenneker.Zoho.OpenApiClient.Crm_widgets;
 using Soenneker.Zoho.OpenApiClient.Currencies;
 using Soenneker.Zoho.OpenApiClient.Custom_views;
 using Soenneker.Zoho.OpenApiClient.Data_sharing;
@@ -305,6 +306,11 @@ namespace Soenneker.Zoho.OpenApiClient
         public global::Soenneker.Zoho.OpenApiClient.Coql.CoqlRequestBuilder Coql
         {
             get => new global::Soenneker.Zoho.OpenApiClient.Coql.CoqlRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The crm_widgets property</summary>
+        public global::Soenneker.Zoho.OpenApiClient.Crm_widgets.Crm_widgetsRequestBuilder Crm_widgets
+        {
+            get => new global::Soenneker.Zoho.OpenApiClient.Crm_widgets.Crm_widgetsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The currencies property</summary>
         public global::Soenneker.Zoho.OpenApiClient.Currencies.CurrenciesRequestBuilder Currencies

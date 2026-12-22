@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Zoho.OpenApiClient.Models
 {
-    /// <summary>Represents the error code for this error variant. Possible values: **FEATURE_NOT_AVAILABLE**.</summary>
+    /// <summary>Represents the error code indicating the feature is not available in the current edition.Possible values:FEATURE_NOT_AVAILABLE - The requested feature is not supported in the current Zoho CRM edition.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum FeatureNotAvailableCode
     {

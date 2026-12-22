@@ -30,7 +30,7 @@ namespace Soenneker.Zoho.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Represents the error code for this error variant. Possible values: **FEATURE_NOT_AVAILABLE**.</summary>
+        /// <summary>Represents the error code indicating the feature is not available in the current edition.Possible values:FEATURE_NOT_AVAILABLE - The requested feature is not supported in the current Zoho CRM edition.</summary>
         public global::Soenneker.Zoho.OpenApiClient.Models.FeatureNotAvailableCode? Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private global::Soenneker.Zoho.OpenApiClient.Models.FeatureNotAvailableCode? _explicitNullValueCode = default!;
         /// <summary>Contains additional details about the error.</summary>
