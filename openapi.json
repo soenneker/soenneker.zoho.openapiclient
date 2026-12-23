@@ -46082,6 +46082,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -46159,6 +46162,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -46259,6 +46265,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -46296,6 +46305,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -46938,6 +46950,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -46975,6 +46990,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -47112,6 +47130,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -47182,6 +47203,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -47316,6 +47340,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -47353,6 +47380,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -48038,6 +48068,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -48075,6 +48108,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -48944,6 +48980,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -48989,6 +49028,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -49034,6 +49076,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -49109,6 +49154,9 @@
             "headers": {
               "X-API-CREDITS-REMAINING": {
                 "schema": {
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$",
                   "type": "string",
                   "description": "Present when >=50% of base daily credits (excluding add-on credits) are consumed. Value is total remaining credits including add-on credits for the rolling 24-hour window.\n",
                   "format": "int64"
@@ -390443,7 +390491,9 @@
         "type": "object",
         "properties": {
           "id": {
-            "maxLength": 18,
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "The unique identifier of the custom function to associate with the automation definition.",
             "format": "int64",
@@ -391076,6 +391126,9 @@
             "description": "Represents the display name of the user who created the automation function."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique identifier of the user who created the automation function.",
             "format": "int64"
@@ -391101,6 +391154,9 @@
             "description": "Represents the API name of the associated CRM module."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique ID of the associated CRM module.",
             "format": "int64"
@@ -391152,7 +391208,7 @@
         "type": "object",
         "properties": {
           "api_name": {
-            "maxLength": 5,
+            "maxLength": 255,
             "type": "string",
             "description": "Represents the API name of the module.",
             "x-zs-$ref": {
@@ -391166,7 +391222,9 @@
             }
           },
           "id": {
-            "maxLength": 18,
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique ID of the module.",
             "format": "int64",
@@ -391426,7 +391484,9 @@
             "description": "Represents the list of arguments configured for the automation function."
           },
           "id": {
-            "maxLength": 18,
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique identifier of the automation function to update.",
             "format": "int64",
@@ -391494,6 +391554,9 @@
         "type": "object",
         "properties": {
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "The unique identifier of the automation function that was processed.",
             "format": "int64"
@@ -391640,6 +391703,9 @@
             "description": "Represents the list of arguments configured for the automation function."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique identifier of the automation function.",
             "format": "int64",
@@ -391687,6 +391753,9 @@
             "description": "Represents the API name of the automation function."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique identifier of the automation function.",
             "format": "int64",
@@ -391721,6 +391790,9 @@
             "description": "Represents the display name of the user who last modified the record."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "Represents the unique ID of the user who last modified the record.",
             "format": "int64"
@@ -391820,6 +391892,9 @@
             "description": "Represents the internal name of the module."
           },
           "id": {
+            "maxLength": 19,
+            "minLength": 1,
+            "pattern": "^[0-9]+$",
             "type": "string",
             "description": "The unique identifier of the module associated with the automation function.",
             "format": "int64"
@@ -582571,6 +582646,9 @@
         "description": "Specify the unique IDs of the records for which you want to perform the operation. Accepts comma-separated values.",
         "required": true,
         "schema": {
+          "maxLength": 19,
+          "minLength": 1,
+          "pattern": "^[0-9]+$",
           "type": "string",
           "format": "int64"
         },
@@ -582583,6 +582661,8 @@
         "required": true,
         "schema": {
           "maxLength": 255,
+          "minLength": 1,
+          "pattern": "^[0-9]+$",
           "type": "string",
           "format": "int64",
           "example": "{functionId}"
